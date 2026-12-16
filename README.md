@@ -15,18 +15,6 @@ Requires **Module Manager**. KSP 1.12.
 
 Each site can be studied once per save: once per body and biome for core samples, and once per asteroid (per body and situation) for asteroid samples. The drill refuses to sample a site that's already been studied.
 
-## Files
-
-```
-GameData/SimpleSampleScience/
-  Plugins/SimpleSampleScience.dll
-  Patches/SSS_Parts.cfg          Module Manager patches: ore tanks, drills, labs (all tuning lives here)
-  Science/SSS_Experiments.cfg    sss_coreSample and sss_asteroidSample, with RESULTS per body
-  Localization/en-us.cfg         every player-facing string
-  SSS_Settings.cfg               author tool switch
-  SimpleSampleScience.version    KSP-AVC
-Source/SimpleSampleScience/      C# source and csproj
-```
 
 ## Tuning (Patches/SSS_Parts.cfg)
 
