@@ -1,0 +1,44 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Build: set KSPDIR to your KSP install (here, as an environment variable, or with -p:KSPDIR=...).
+    On Mac the Managed folder is KSP.app/Contents/Resources/Data/Managed; adjust KSPManaged to match.
+    After a build, SimpleSampleScience.dll is copied into ../../GameData/SimpleSampleScience/Plugins.
+  -->
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <AssemblyName>SimpleSampleScience</AssemblyName>
+    <RootNamespace>SimpleSampleScience</RootNamespace>
+    <LangVersion>8.0</LangVersion>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <KSPDIR Condition="'$(KSPDIR)' == ''">C:\Program Files (x86)\Steam\steamapps\common\Kerbal Space Program</KSPDIR>
+    <KSPManaged>$(KSPDIR)\KSP_x64_Data\Managed</KSPManaged>
+    <ModPlugins>$(MSBuildProjectDirectory)\..\..\GameData\SimpleSampleScience\Plugins</ModPlugins>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="Assembly-CSharp">
+      <HintPath>$(KSPManaged)\Assembly-CSharp.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine">
+      <HintPath>$(KSPManaged)\UnityEngine.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(KSPManaged)\UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <!-- Physics.Raycast lives here, not in CoreModule. -->
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>$(KSPManaged)\UnityEngine.PhysicsModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <Target Name="CopyToGameData" AfterTargets="Build">
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(ModPlugins)" />
+  </Target>
+
+</Project>
