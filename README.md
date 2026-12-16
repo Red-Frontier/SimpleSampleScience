@@ -1,8 +1,8 @@
 # Simple Sample Science
 
-Drill a core sample, carry it home in an ore tank, and study it in a lab.
+Drills can collect a core sample occupying 75 Ore capacity so you can carry it home in an small radial ore tank, and study it in a lab for extra science.
 
-Any stock surface drill can take a **core sample** from the ground it's standing on, and any asteroid drill can take an **asteroid sample** from a grappled asteroid. The sample is real ore sitting in a real tank: it has mass, it can be moved between tanks, and it can be lost. A science lab studies it into lab data, which the lab's normal Research turns into science.
+Any surface drill using "ModuleResourceHarvester" can take a **core sample** from each unique biome in vanilla KSP and asteroid drill can take an **asteroid sample** from a grappled asteroid. The sample is real ore sitting in a real tank: it has mass, it can be moved between tanks, and it can be lost. A science lab studies it into lab data, which the lab's normal Research turns into science.
 
 Requires **Module Manager**. KSP 1.12.
 
