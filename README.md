@@ -48,7 +48,6 @@ Lab data is about `baseValue × the body's science multiplier × lab bonuses`. T
 
 ## Known limits
 
-* Sandbox: samples work but carry no science (there's no R&D).
 * Asteroid sampling doesn't take mass off the asteroid.
 * The drill doesn't generate heat while sampling.
 * Comets aren't supported yet.
