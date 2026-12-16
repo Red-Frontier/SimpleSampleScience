@@ -9,7 +9,7 @@ Requires **Module Manager**. KSP 1.12.
 ## How to play
 
 1. **Take a sample.** Land with a surface drill, or grapple an asteroid and bring an asteroid drill. Deploy the drill and press **Take Sample**. Pick a tank with 75 units of free space. The drill runs for about 15 seconds, drawing its usual power, and fills that tank with 75 units of fresh ore.
-2. **Read the result.** The stock results dialog opens with what the sample shows. *Keep* holds it, *Discard* lets the ore go back to ordinary ore, and *Transmit* is refused: samples have to be studied, not radioed.
+2. **Read the result.** The stock results dialog opens with what the sample shows . *Keep* holds it, *Discard* lets the ore go back to ordinary ore, and *Transmit* is refused: samples have to be studied, not radioed. (dialogs may have placeholder text for initial release)
 3. **Carry it.** The tank is locked with the stock flow padlock, so ISRU and drills leave it alone. **Transfer Sample** moves it to another tank at the stock pump rate, using the same targeting as moving science data. If you open the padlock yourself and something draws the tank below 75 units, the sample is gone.
 4. **Study it.** With a crewed lab on the same vessel, press **Review Sample**, then **Send to Lab**. The lab uses the sample's ore over about 5 minutes and adds the sample's lab data as it goes. Research then turns that data into science like anything else in the lab.
 
